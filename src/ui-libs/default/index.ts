@@ -1,0 +1,1 @@
+export { defaultUIAdapter } from './adapter';
