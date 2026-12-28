@@ -14,6 +14,7 @@
   },
   "files": [
     "dist",
+    "NOTICE",
     "SKILL.md",
     "src/templates"
   ],
@@ -50,8 +51,8 @@
     "react",
     "assistant"
   ],
-  "author": "",
-  "license": "MIT",
+  "author": "Abhishek Verma (https://axvrma.com)",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": ""

@@ -238,4 +238,8 @@ if (errors.length > 0) {
 
 ## License
 
-MIT
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [formflow-ai-assistant](https://github.com/axvrma/formflow-ai-assistant) by [Abhishek Verma](https://axvrma.com)
